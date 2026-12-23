@@ -1,0 +1,26 @@
+[project]
+name = "financial-tracker"
+version = "0.1.0"
+description = "Turn bank statements into categorized spending reports, locally."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""  # flat layout: financial_tracker/ at the repo root
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["I", "B", "UP"]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "ruff>=0.17.8",
+]
