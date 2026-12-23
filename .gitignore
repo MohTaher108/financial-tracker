@@ -10,3 +10,8 @@
 .env
 __pycache__/
 *.pyc
+.venv/
+
+# Data: everything is ignored except mock data. Real statements go in data/confidential/.
+data/*
+!data/mock/
