@@ -9,4 +9,4 @@ A local-only Python CLI that turns bank statements (Chase CSV exports) into cate
 ## Layout
 - `financial_tracker/`: the package (flat layout)
 - `data/mock/`: made-up CSVs for running the app by hand. Committed, and Claude can read them.
-- `data/confidential/`: real statements. **Never read, search or open anything here.** It's gitignored, and the harness denies Claude reads. Everything else under `data/` is also gitignored.
+- `data/confidential/`: real statements. Gitignored, and **off-limits to Claude**: see `.claude/rules/confidential-data.md`. Everything else under `data/` is also gitignored.
